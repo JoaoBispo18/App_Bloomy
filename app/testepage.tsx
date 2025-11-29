@@ -7,12 +7,12 @@ export default function testePage() {
         {
             questionText: "Qual o nome do gato em inglês?",
             alternatives: ["A) Cat", "B) Lion", "C) Horse", "D) Dog"],
-            correctAnswer: 1,
+            correctAnswer: 0,
         },
         {
             questionText: "Qual a tradução do verbo 'Think'?",
             alternatives: ["A) Desenhar", "B) Pensar", "C) Caminhar", "D) Rir"],
-            correctAnswer: 0,
+            correctAnswer: 1,
         },
         {
             questionText: "Na frase 'Eu gosto de desenhar.', como fica o verbo 'desenhar' em inglês?",
